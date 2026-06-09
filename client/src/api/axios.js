@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+// In production, use the Render backend; in dev, proxy via Vite
+const API_BASE_URL = import.meta.env.VITE_API_URL
+  || (import.meta.env.PROD ? 'https://job-application-tracker-a9sy.onrender.com/api' : '/api');
 
 const api = axios.create({
   baseURL: API_BASE_URL,

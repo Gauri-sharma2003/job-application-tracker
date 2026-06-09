@@ -4,6 +4,7 @@ const allowedOrigins = [
   CLIENT_URL,
   'http://localhost:5173',
   'http://localhost:5174',
+  'https://job-application-tracker-ten-phi.vercel.app',
 ].filter(Boolean);
 
 // Also allow any Vercel preview URLs
