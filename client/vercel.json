@@ -5,5 +5,8 @@
   "installCommand": "npm install",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  ],
+  "env": {
+    "VITE_API_URL": "https://job-application-tracker-a9sy.onrender.com/api"
+  }
 }
